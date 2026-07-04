@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #4b2e39;
+  background:
+    radial-gradient(circle at top left, rgba(255,214,232,.9), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(255,239,204,.95), transparent 35%),
+    linear-gradient(135deg,#fff7fb,#ffe3ec,#fff0d8);
+  overflow-x: hidden;
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+}
+
+/* Continue with ALL the remaining CSS from your code... */
